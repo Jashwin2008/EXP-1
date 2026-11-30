@@ -91,7 +91,8 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 
 ### B. KCL – Current measurements
-<img width="316" height="165" alt="Screenshot 2026-11-30 104444" src="https://github.com/user-attachments/assets/12b3663f-df80-4479-847b-8661007186d2" />
+<img width="417" height="91" alt="Screenshot 2026-11-30 105659" src="https://github.com/user-attachments/assets/2abc1485-b944-4119-9669-f657485483f8" />
+
 
 ## CALCULATIONS
 
