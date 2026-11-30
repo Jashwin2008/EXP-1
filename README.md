@@ -87,7 +87,7 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
-<img width="223" height="146" alt="Screenshot 2026-11-30 104611" src="https://github.com/user-attachments/assets/59bd4140-e7e4-493e-804d-e5f28f818f5c" />
+<img width="316" height="165" alt="Screenshot 2026-11-30 104444" src="https://github.com/user-attachments/assets/12b3663f-df80-4479-847b-8661007186d2" />
 
 
 ### B. KCL – Current measurements
@@ -98,7 +98,6 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 ### A. KVL
 
 According to KVL, **Vs = VR1 + VR2 + VR3**.
-
 Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
 
 <img width="286" height="435" alt="Screenshot 2026-11-30 105338" src="https://github.com/user-attachments/assets/1b33a427-3fdf-423f-8c2c-d22280b2bfaf" />
